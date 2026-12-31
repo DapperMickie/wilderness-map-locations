@@ -65,7 +65,6 @@ public class WildernessMapLocationsPlugin extends Plugin
 	}
 
 	private final static WildernessMapPoint[] mapPoints = new WildernessMapPoint[]{
-		new WildernessMapPoint("Rev Cave", new WorldPoint(3130, 3838, 0)), // REV CAVE
 		new WildernessMapPoint("35 Port", new WorldPoint(3106, 3789, 0)), // 35 PORT
 		new WildernessMapPoint("East Mossy", new WorldPoint(3180, 3795, 0)), // EAST MOSS GIANTS
 		new WildernessMapPoint("27 Port", new WorldPoint(3035, 3724, 0)), // 27 PORT
@@ -140,10 +139,37 @@ public class WildernessMapLocationsPlugin extends Plugin
 		new WildernessMapPoint("Lever", new WorldPoint(3155, 3925, 0)), // LEVER
 		new WildernessMapPoint("Resource Area", new WorldPoint(3186, 3933, 0)), // RESOURCE AREA
 		new WildernessMapPoint("Axe Hut", new WorldPoint(3190, 3960, 0)), // AXE HUT
-		new WildernessMapPoint("South Rev Exit", new WorldPoint(3075, 3653, 0)), // SOUTH REV EXIT
 		new WildernessMapPoint("Dark Warrior Castle", new WorldPoint(3029, 3631, 0)), // DARK WARRIOR CASTLE
 		new WildernessMapPoint("Crazy Arch", new WorldPoint(2977, 3691, 0)), // CRAZY ARCH
 		new WildernessMapPoint("Black Salamender", new WorldPoint(3298, 3677, 0)), // BLACK SALAMENDER
 		new WildernessMapPoint("Zombie Pirate Chest", new WorldPoint(3367, 3625, 0)), // ZOMBIE PIRATE CHEST
+
+		// Revenant Caves (surface entrances and exit trapdoors)
+		new WildernessMapPoint("40 Revs", new WorldPoint(3124, 3831, 0)),
+		new WildernessMapPoint("26 Revs", new WorldPoint(3067, 3740, 0)),
+		new WildernessMapPoint("17 Revs", new WorldPoint(3073, 3654, 0)),
+		new WildernessMapPoint("Rev Exit (N)", new WorldPoint(3122, 3805, 0)),
+		new WildernessMapPoint("Rev Exit (S)", new WorldPoint(3103, 3655, 0)),
+
+		// Revenant Caves (interior)
+		new WildernessMapPoint("40 Entry", new WorldPoint(3240, 10235, 0)),
+		new WildernessMapPoint("Knights", new WorldPoint(3218, 10219, 0)),
+		new WildernessMapPoint("N Exit", new WorldPoint(3244, 10215, 0)),
+		new WildernessMapPoint("Drags", new WorldPoint(3238, 10200, 0)),
+		new WildernessMapPoint("Imps (N)", new WorldPoint(3215, 10195, 0)),
+		new WildernessMapPoint("Quads", new WorldPoint(3177, 10194, 0)), // Two demons and two cyclopes
+		new WildernessMapPoint("Hounds", new WorldPoint(3246, 10171, 0)),
+		new WildernessMapPoint("Dark Beasts", new WorldPoint(3207, 10165, 0)),
+		new WildernessMapPoint("Pyres (W)", new WorldPoint(3175, 10154, 0)),
+		new WildernessMapPoint("Pyres (E)", new WorldPoint(3252, 10144, 0)),
+		new WildernessMapPoint("Orks (N)", new WorldPoint(3225, 10132, 0)),
+		new WildernessMapPoint("26 Entry", new WorldPoint(3187, 10127, 0)),
+		new WildernessMapPoint("Demons", new WorldPoint(3162, 10114, 0)),
+		new WildernessMapPoint("Hobs", new WorldPoint(3243, 10100, 0)),
+		new WildernessMapPoint("Orks (S)", new WorldPoint(3215, 10096, 0)),
+		new WildernessMapPoint("Imps (S)", new WorldPoint(3200, 10072, 0)),
+		new WildernessMapPoint("Goblins", new WorldPoint(3224, 10070, 0)),
+		new WildernessMapPoint("S Exit", new WorldPoint(3218, 10058, 0)),
+		new WildernessMapPoint("17 Entry", new WorldPoint(3194, 10055, 0)),
 	};
 }
