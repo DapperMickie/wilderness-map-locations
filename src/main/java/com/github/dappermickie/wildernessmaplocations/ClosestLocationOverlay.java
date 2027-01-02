@@ -88,7 +88,7 @@ public class ClosestLocationOverlay extends OverlayPanel
 		return client.getVarbitValue(Varbits.IN_WILDERNESS) == 1;
 	}
 
-	private WildernessMapPoint getClosestLocation(WorldPoint playerLocation)
+	static WildernessMapPoint getClosestLocation(WorldPoint playerLocation)
 	{
 		WildernessMapPoint closestPoint = null;
 		double closestDistance = Double.MAX_VALUE;
