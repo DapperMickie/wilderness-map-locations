@@ -73,8 +73,11 @@ public class WildernessMapLocationsPlugin extends Plugin
 		new WildernessMapPoint("Cemetery", new WorldPoint(2975, 3749, 0)), // CEMETERY
 		new WildernessMapPoint("Chaos Altar", new WorldPoint(2965, 3820, 0)), // CHAOS ALTAR
 		new WildernessMapPoint("44 Port", new WorldPoint(2980, 3859, 0)), // 44 PORT
+		new WildernessMapPoint("Lava Maze TP", new WorldPoint(3028, 3840, 0)),
+		new WildernessMapPoint("Maze Jump", new WorldPoint(3092, 3880, 0)),
 		new WildernessMapPoint("Rune Rock", new WorldPoint(3055, 3889, 0)), // RUNE ROCK
 		new WildernessMapPoint("Spider Hill", new WorldPoint(3168, 3884, 0)), // SPIDER HILL
+		new WildernessMapPoint("Lavas Jump", new WorldPoint(3200, 3807, 0)),
 		new WildernessMapPoint("Lavas", new WorldPoint(3202, 3832, 0)), // LAVAS
 		new WildernessMapPoint("50 Port", new WorldPoint(3307, 3920, 0)), // 50 PORT
 		new WildernessMapPoint("New Gate", new WorldPoint(3336, 3900, 0)), // NEW GATE
@@ -100,6 +103,7 @@ public class WildernessMapLocationsPlugin extends Plugin
 		new WildernessMapPoint("Carralanger", new WorldPoint(3167, 3673, 0)), // CARRALANGER
 		new WildernessMapPoint("Crab TP", new WorldPoint(3351, 3783, 0)), // WILDY CRAB
 		new WildernessMapPoint("Old Gate", new WorldPoint(3224, 3911, 0)), // OLD GATE
+		new WildernessMapPoint("Rogues' Castle", new WorldPoint(3285, 3942, 0)),
 		new WildernessMapPoint("Scorpia", new WorldPoint(3235, 3945, 0)), // OLD GATE
 		new WildernessMapPoint("Kbd Cage (N)", new WorldPoint(3014, 3870, 0)), // NORTH KBD CAGE
 		new WildernessMapPoint("Spindel", new WorldPoint(3180, 3744, 0)), // SPINDEL
